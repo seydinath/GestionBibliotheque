@@ -1,0 +1,5 @@
+export const Evenements = Object.freeze({
+  LIVRE_EMPRUNTE: "LIVRE_EMPRUNTE",
+  LIVRE_RETOURNE: "LIVRE_RETOURNE",
+  LIVRE_EN_RETARD: "LIVRE_EN_RETARD",
+});
